@@ -1,10 +1,25 @@
 <!-- index.html (Collaborateur A) -->
 <!doctype html>
 <html lang="fr">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Compteur de clics</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
   <body>
-    <h1>Compteur de clics</h1>
-    <p id="count">0</p>
-    <button id="btn-plus">Ajouter +1</button>
+    <main class="card">
+      <span class="badge">Collaborateurs A &amp; B</span>
+      <h1>Compteur de clics</h1>
+      <p id="compteur" class="compteur" aria-live="polite">0</p>
+
+      <div class="actions">
+        <button id="btn-moins" type="button" class="btn btn-secondary">-1</button>
+        <button id="btn-plus" type="button" class="btn btn-primary">Ajouter +1</button>
+        <button id="btn-reset" type="button" class="btn btn-ghost">Reset</button>
+      </div>
+    </main>
+
     <script src="script.js"></script>
   </body>
 </html>
